@@ -14,7 +14,7 @@
 
       <div class="glass-bg">
         <Header 
-          text="Tyler Ybara"
+          text="Ty & V's Gallery"
           fontFamily="Dancing Script, cursive"
           :fontSize="150"
           :width="900"
