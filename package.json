@@ -1,0 +1,33 @@
+{
+  "name": "cspace",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "generate:assets": "node scripts/generate-assets-manifest.js",
+    "dev": "npm run generate:assets && vite",
+    "build": "npm run generate:assets && vite build",
+    "watch:assets": "chokidar \"public/backgrounds/**/*\" -c \"node scripts/generate-assets-manifest.js\"",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2",
+    "lil-gui": "^0.21.0",
+    "lodash": "^4.17.23",
+    "maath": "^0.10.8",
+    "meshline": "^3.3.1",
+    "opentype.js": "^1.3.4",
+    "simple-spring": "^1.3.1",
+    "three": "^0.183.1",
+    "three.meshline": "^1.4.0",
+    "vivus": "^0.4.6",
+    "vue": "^3.5.27"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.3",
+    "vite": "^7.3.1",
+    "vite-plugin-vue-devtools": "^8.0.5"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
